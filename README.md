@@ -7,19 +7,6 @@
 **아이티스텐다드** · 웹 개발자  
 2021.08 ~ 2026.05
 
-- 13개 기관의 연구윤리 심의 시스템(e-IRB, e-IACUC), LMS 및 학회 시스템 개발·운영
-- 고객사 요구사항 협의, 레거시 시스템 리뉴얼, 데이터 이관 및 조회 성능 개선
-
-<details>
-<summary>🎓 Certifications & Education</summary>
-
-- 정보처리기사
-- SQLD
-- 인덕대학교 컴퓨터소프트웨어학과 졸업
-- 학점은행제 컴퓨터공학 학사 학위 취득
-
-</details>
-
 ## 🛠 Tech Stack
 
 **실무 경험:** PHP, MySQL, JavaScript, jQuery, Linux, Apache, NCP  
@@ -41,3 +28,9 @@
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![NCP](https://img.shields.io/badge/NCP-03C75A?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+## 📊 GitHub Stats
+
+<p>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=hyunw0517&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyunw0517&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
+</p>
