@@ -1,6 +1,6 @@
 ## 👨‍💻 최현우 | Full-Stack Engineer 
 
-안녕하세요. PHP, TypeScript 풀스택 프로젝트 경험을 갖춘 개발자 최현우입니다.
+안녕하세요. PHP, TypeScript 풀스택 개발 경험을 갖춘 개발자 최현우입니다.
 
 ## 💼 Experience
 
