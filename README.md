@@ -9,7 +9,7 @@
 
 ## 🛠 Tech Stack
 
-**실무 경험:** PHP, MySQL, JavaScript, jQuery, Linux, Apache, NCP  
+**실무 경험:** PHP, MySQL, MariaDB, JavaScript, jQuery, Linux, Apache, NCP  
 **개인 프로젝트:** TypeScript, NestJS, Next.js, React, PostgreSQL, Docker, AWS
 
 ### Languages
